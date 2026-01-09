@@ -70,4 +70,4 @@ The `SECRET_KEY` is currently loaded from an environment variable for security. 
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is a open source project and is available under the [MIT License](LICENSE).
