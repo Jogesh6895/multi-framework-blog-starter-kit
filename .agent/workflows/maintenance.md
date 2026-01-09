@@ -33,3 +33,7 @@ To add a new table to the database:
 
 - **Missing SQLite**: If you encounter `ModuleNotFoundError: No module named '_sqlite3'`, ensure you are using a Python version that includes the SQLite standard library (e.g., Python 3.12).
 - **Environment Management**: Always use a virtual environment and keep `requirements.txt` updated.
+
+## 5. License
+
+This project is licensed under the MIT License. See the [LICENSE](file:///home/jogesh/Desktop/Projects/git_projects/flask_blog_starter_kit/LICENSE) file in the root directory for full details.

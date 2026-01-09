@@ -1,11 +1,11 @@
 # Flask Blog Starter Kit
 
-**SEO-Friendly Description:** A comprehensive, modular Flask blog boilerplate for developers. This production-ready starter kit includes user authentication (Registration/Login), SQLAlchemy database models, and a clean, scalable architecture. Perfect for building and learning professional Python web applications.
+**Description:** A comprehensive, modular Flask blog boilerplate for developers. This production-ready starter kit includes user authentication (Registration/Login), SQLAlchemy database models, and a clean, scalable architecture. Perfect for building and learning professional Python web applications.
 
 ## Project Structure
 
 ```text
-FlaskTestProject/
+flask_blog_starter_kit/
 ├── flaskblog/          # Main application package
 │   ├── static/         # Static assets (CSS, JS, images)
 │   ├── templates/      # HTML templates (Jinja2)
@@ -15,7 +15,9 @@ FlaskTestProject/
 │   └── routes.py       # View routes and logic
 ├── run.py              # Application entry point
 ├── requirements.txt    # Python dependencies
+├── .agent/             # Agent workflows and configurations
 ├── .gitignore          # Files excluded from version control
+├── LICENSE             # Project license
 └── README.md           # Project documentation
 ```
 
@@ -65,3 +67,7 @@ This starter kit is designed to be easily extensible. Future planned features in
 ## Security Note
 
 The `SECRET_KEY` is currently loaded from an environment variable for security. For local development, a default key is used. Always set `SECRET_KEY` in your production environment.
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
