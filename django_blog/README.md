@@ -77,7 +77,7 @@ Execute the following command to start the development server:
 python manage.py runserver
 ```
 
-The application will be available at `http://127.0.0.1:8000`.
+The application will be available at `http://127.0.0.1:8001`.
 
 ## Features
 

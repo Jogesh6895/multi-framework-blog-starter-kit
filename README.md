@@ -13,7 +13,7 @@ This repository contains three complete blog implementations, each in a separate
 ## Project Structure
 
 ```text
-multi-framework-blog/
+multi_framework_blog_starter_kit/
 ├── flask_blog/          # Flask implementation
 │   ├── static/         # Static assets (CSS, JS, images)
 │   ├── templates/      # HTML templates (Jinja2)
@@ -50,7 +50,7 @@ multi-framework-blog/
 │   └── requirements.txt # Python dependencies
 │
 ├── LICENSE            # MIT License
-├── AGENT_REFERENCE.md # Agent reference file for AI assistance
+├── AGENTS.md         # Agent reference file for AI assistance
 └── README.md         # This file
 ```
 
@@ -67,6 +67,7 @@ All three implementations include:
 ## Framework-Specific Features
 
 ### Flask
+
 - Lightweight and flexible
 - Minimal boilerplate
 - Jinja2 templating
@@ -74,6 +75,7 @@ All three implementations include:
 - WTForms for form validation
 
 ### Django
+
 - Built-in admin panel
 - Comprehensive ORM
 - Django Forms with built-in validation
@@ -81,6 +83,7 @@ All three implementations include:
 - Mature ecosystem
 
 ### FastAPI
+
 - Async support for high performance
 - Automatic API documentation (Swagger UI)
 - Pydantic schemas for validation
@@ -94,34 +97,36 @@ Choose your preferred framework and navigate to its directory for specific setup
 ```bash
 # For Flask
 cd flask_blog
+pip install -r requirements.txt
+python -c "from flask_blog import app, db; with app.app_context(): db.create_all()"
 python run.py
 
 # For Django
 cd django_blog
 pip install -r requirements.txt
 python manage.py migrate
-python manage.py runserver
+python manage.py runserver 8001
 
 # For FastAPI
 cd fastapi_blog
 pip install -r requirements.txt
 python -c "from app.database import engine, Base; Base.metadata.create_all(bind=engine)"
-uvicorn app.main:app --reload
+uvicorn app.main:app --reload --port 8002
 ```
 
 For detailed setup instructions, see the README.md in each respective directory.
 
 ## Technology Comparison
 
-| Feature | Flask | Django | FastAPI |
-|---------|-------|--------|---------|
-| **Routing** | Decorator-based | URLconf patterns | Decorator-based |
-| **ORM** | Flask-SQLAlchemy | Django ORM | SQLAlchemy |
-| **Forms** | WTForms | Django Forms | Pydantic |
-| **Templates** | Jinja2 | Django Templates | Jinja2 |
-| **Async** | Limited | Limited | Native |
-| **API Docs** | Manual/Flask-RESTful | Django REST Framework | Automatic (Swagger) |
-| **Admin** | Flask-Admin | Built-in | Manual |
+| Feature       | Flask                | Django                | FastAPI             |
+| ------------- | -------------------- | --------------------- | ------------------- |
+| **Routing**   | Decorator-based      | URLconf patterns      | Decorator-based     |
+| **ORM**       | Flask-SQLAlchemy     | Django ORM            | SQLAlchemy          |
+| **Forms**     | WTForms              | Django Forms          | Pydantic            |
+| **Templates** | Jinja2               | Django Templates      | Jinja2              |
+| **Async**     | Limited              | Limited               | Native              |
+| **API Docs**  | Manual/Flask-RESTful | Django REST Framework | Automatic (Swagger) |
+| **Admin**     | Flask-Admin          | Built-in              | Manual              |
 
 ## Future Enhancements
 
@@ -141,6 +146,7 @@ Planned features for all implementations:
 - Implement proper password hashing (bcrypt/argon2) in production
 - Use HTTPS in production
 - Implement rate limiting and CSRF protection
+- See [SECURITY.md](SECURITY.md) for detailed security guidelines and production deployment checklist
 
 ## License
 

@@ -52,14 +52,14 @@ python -c "from app.database import engine, Base; Base.metadata.create_all(bind=
 Execute the following command to start the development server:
 
 ```bash
-uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
+uvicorn app.main:app --reload --host 127.0.0.1 --port 8002
 ```
 
-The application will be available at `http://127.0.0.1:8000`.
+The application will be available at `http://127.0.0.1:8002`.
 
 ## Features
 
-- **User Authentication**: JWT token-based authentication with OAuth2.
+- **User Authentication**: Secure form-based registration and login flows.
 - **Database**: Integrated SQLite database with SQLAlchemy for robust data management.
 - **Async Support**: Fast and efficient async request handling.
 - **Validation**: Pydantic schemas for request/response validation.
@@ -69,6 +69,7 @@ The application will be available at `http://127.0.0.1:8000`.
 ## Security Note
 
 The `SECRET_KEY` is defined in main.py. Always set proper security settings in production:
+
 - Use a strong `SECRET_KEY`
 - Use a production database (PostgreSQL/MySQL)
 - Implement rate limiting

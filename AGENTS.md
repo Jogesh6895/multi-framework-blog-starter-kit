@@ -7,13 +7,13 @@ This is a multi-framework blog starter kit project implementing the same blog fu
 ## Project Structure
 
 ```
-multi-framework-blog/
+multi_framework_blog_starter_kit/
 ├── flask_blog/          # Flask implementation
 ├── django_blog/         # Django implementation
 ├── fastapi_blog/        # FastAPI implementation
 ├── LICENSE
 ├── README.md
-└── AGENT_REFERENCE.md   # This file
+└── AGENTS.md           # This file
 ```
 
 ## Common Functionality Across All Frameworks
@@ -51,6 +51,7 @@ Each framework implementation provides:
 ```bash
 cd flask_blog
 pip install -r requirements.txt
+python -c "from flask_blog import app, db; with app.app_context(): db.create_all()"
 python run.py
 # Access at http://127.0.0.1:5000
 ```
@@ -147,7 +148,7 @@ uvicorn app.main:app --reload --host 127.0.0.1 --port 8002
 - Automatic Swagger UI at `/docs`
 - Jinja2Templates for HTML rendering
 - Bcrypt password hashing via passlib
-- OAuth2-style authentication (simplified for demo)
+- OAuth2-style password hashing with Form support (simplified for demo)
 
 ## Database Models
 

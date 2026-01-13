@@ -43,7 +43,8 @@ def register():
 def login():
     form = LoginForm()
     if form.validate_on_submit():
-        if form.email.data == "admin@blog.com" and form.password.data == "password":
+        user = User.query.filter_by(email=form.email.data).first()
+        if user and user.password == form.password.data:
             flash("You have been logged in!", "success")
             return redirect(url_for("home"))
         else:

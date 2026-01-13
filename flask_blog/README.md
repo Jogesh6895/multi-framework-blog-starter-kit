@@ -32,7 +32,15 @@ cd flask_blog
 pip install -r requirements.txt
 ```
 
-### 3. Running the Application
+### 3. Database Setup (Optional)
+
+The database will be created automatically on first run if it doesn't exist, but you can initialize it manually:
+
+```bash
+python -c "from flask_blog import app, db; with app.app_context(): db.create_all()"
+```
+
+### 4. Running the Application
 
 Execute the following command to start the development server:
 
