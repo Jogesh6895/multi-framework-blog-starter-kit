@@ -1,5 +1,16 @@
 # Multi-Framework Blog Starter Kit
 
+[![Python](https://img.shields.io/badge/Python-3.9+-blue?style=flat-square&logo=python)](https://www.python.org/)
+[![Flask](https://img.shields.io/badge/Flask-2.x-black?style=flat-square&logo=flask)](https://flask.palletsprojects.com/)
+[![Django](https://img.shields.io/badge/Django-4.2+-092E20?style=flat-square&logo=django)](https://docs.djangoproject.com/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-0.104+-009688?style=flat-square&logo=fastapi)](https://fastapi.tiangolo.com/)
+[![SQLite](https://img.shields.io/badge/SQLite-3-003B57?style=flat-square&logo=sqlite)](https://www.sqlite.org/)
+[![Bootstrap](https://img.shields.io/badge/Bootstrap-4.3-7952B3?style=flat-square&logo=bootstrap)](https://getbootstrap.com/)
+[![Jinja2](https://img.shields.io/badge/Jinja2-Templates-B41717?style=flat-square&logo=jinja)](https://jinja.palletsprojects.com/)
+[![License](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
+[![Open Source](https://img.shields.io/badge/Open%20Source-%E2%9D%A4-brightgreen?style=flat-square)](#contributing)
+[![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-blueviolet?style=flat-square)](#contributing)
+
 **Description:** A comprehensive blog application implemented in three popular Python web frameworks: Flask, Django, and FastAPI. Each implementation provides the same functionality with framework-specific best practices, perfect for comparing frameworks or learning different approaches to web development.
 
 ## Project Overview
